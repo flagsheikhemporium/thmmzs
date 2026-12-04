@@ -1,0 +1,11 @@
+{
+  "full": {
+    "seq": "3",
+    "difference": {"field": "asks[0].order_id", "expected": "40", "actual": "30"}
+  },
+  "trades": {
+    "seq": "4",
+    "difference": {"field": "trades[0].maker", "expected": "40", "actual": "30"}
+  },
+  "aggregate": {"status": "match", "commands": "4"}
+}

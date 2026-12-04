@@ -1,0 +1,42 @@
+{
+  "examples/fifo.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"10"}]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"10"},{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"3","trades":[{"maker":"40","taker":"20","price":"100","quantity":"4"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"6"},{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"4","trades":[{"maker":"40","taker":"10","price":"100","quantity":"6"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"8"}]}
+  ],
+  "tests/matching/exhaust-head.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"4"}]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"4"},{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"3","trades":[{"maker":"40","taker":"20","price":"100","quantity":"4"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"4","trades":[{"maker":"30","taker":"10","price":"100","quantity":"1"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"7"}]}
+  ],
+  "tests/matching/price-priority.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"101","quantity":"3"}]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"2"},{"order_id":"40","price":"101","quantity":"3"}]},
+    {"seq":"3","trades":[{"maker":"30","taker":"20","price":"100","quantity":"1"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"1"},{"order_id":"40","price":"101","quantity":"3"}]}
+  ],
+  "tests/matching/sweep.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"2"}]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"2"},{"order_id":"30","price":"101","quantity":"3"}]},
+    {"seq":"3","trades":[{"maker":"40","taker":"20","price":"100","quantity":"2"},{"maker":"30","taker":"20","price":"101","quantity":"2"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"101","quantity":"1"}]}
+  ],
+  "tests/matching/cancel-remainder.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"10"}]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"10"},{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"3","trades":[{"maker":"40","taker":"20","price":"100","quantity":"4"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"6"},{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"4","trades":[],"newly_cancelled":"6","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"5","trades":[{"maker":"30","taker":"10","price":"100","quantity":"1"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"30","price":"100","quantity":"7"}]}
+  ],
+  "tests/matching/mirror.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[{"order_id":"40","price":"100","quantity":"10"}],"asks":[]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[{"order_id":"40","price":"100","quantity":"10"},{"order_id":"30","price":"100","quantity":"8"}],"asks":[]},
+    {"seq":"3","trades":[{"maker":"40","taker":"20","price":"100","quantity":"4"}],"newly_cancelled":"0","bids":[{"order_id":"40","price":"100","quantity":"6"},{"order_id":"30","price":"100","quantity":"8"}],"asks":[]},
+    {"seq":"4","trades":[{"maker":"40","taker":"10","price":"100","quantity":"6"}],"newly_cancelled":"0","bids":[{"order_id":"30","price":"100","quantity":"8"}],"asks":[]}
+  ],
+  "tests/matching/fifo-prefix.jsonl": [
+    {"seq":"1","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"10"}]},
+    {"seq":"2","trades":[],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"10"},{"order_id":"30","price":"100","quantity":"8"}]},
+    {"seq":"3","trades":[{"maker":"40","taker":"20","price":"100","quantity":"4"}],"newly_cancelled":"0","bids":[],"asks":[{"order_id":"40","price":"100","quantity":"6"},{"order_id":"30","price":"100","quantity":"8"}]}
+  ]
+}

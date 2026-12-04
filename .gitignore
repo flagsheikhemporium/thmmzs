@@ -1,0 +1,17 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+/计划.md
+/实现计划.md
+/build*/
+/out/
+/cmake-build-*/
+/CMakeUserPresets.json
+/.vs/
+/.vscode/
+/.idea/
+*.exe
+*.obj
+*.o
+*.a
+*.pdb
+*.dmp
+__pycache__/

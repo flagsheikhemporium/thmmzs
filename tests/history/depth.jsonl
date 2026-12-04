@@ -1,0 +1,4 @@
+{"asks":[],"bids":[],"seq":"0","type":"snapshot"}
+{"changes":[{"price":"100","quantity":"10","side":"sell"}],"seq":"1","type":"delta"}
+{"asks":[{"price":"100","quantity":"14"}],"bids":[],"seq":"3","type":"snapshot"}
+{"changes":[{"price":"100","quantity":"8","side":"sell"}],"seq":"4","type":"delta"}

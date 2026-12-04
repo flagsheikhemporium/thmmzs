@@ -1,0 +1,109 @@
+{
+  "experiment": {
+    "case_id": "experiment-508487dbc89fc8b5",
+    "input": "experiment/input.jsonl",
+    "observed": {
+      "candidate": [
+        {
+          "maker": "30",
+          "price": "100",
+          "quantity": "1",
+          "taker": "50"
+        }
+      ],
+      "reference": [
+        {
+          "maker": "40",
+          "price": "100",
+          "quantity": "1",
+          "taker": "50"
+        }
+      ],
+      "seq": "4"
+    },
+    "report": "experiment/report.json",
+    "sha256": "508487dbc89fc8b5d3af5302322eedda24f112a31c75787bd0d2a05a4983f364",
+    "summary": {
+      "first_difference": {
+        "mode": "trades",
+        "seq": "4"
+      },
+      "first_fill_difference": {
+        "mode": "trades",
+        "seq": "4"
+      },
+      "reduction_allowed": true,
+      "regression_analysis_allowed": true,
+      "status": "divergence",
+      "unknown": [
+        "full_not_requested",
+        "aggregate_not_requested",
+        "source_location"
+      ]
+    }
+  },
+  "order": {
+    "command_id": "105",
+    "order_id": "50",
+    "price": "100",
+    "quantity": "1",
+    "seq": "4",
+    "side": "buy",
+    "time_us": "1000",
+    "type": "new"
+  },
+  "original": {
+    "case_id": "original-d9626189ad055e6b",
+    "input": "original/input.jsonl",
+    "observed": {
+      "candidate": [
+        {
+          "maker": "40",
+          "price": "100",
+          "quantity": "4",
+          "taker": "20"
+        }
+      ],
+      "reference": [
+        {
+          "maker": "40",
+          "price": "100",
+          "quantity": "4",
+          "taker": "20"
+        }
+      ],
+      "seq": "3"
+    },
+    "queue_difference": {
+      "actual": "30",
+      "expected": "40",
+      "field": "asks[0].order_id"
+    },
+    "report": "original/report.json",
+    "sha256": "d9626189ad055e6bcd0929e959b1e8677a86a1ee38deb8e8b8cc401bcf5bf22f",
+    "summary": {
+      "first_difference": {
+        "mode": "full",
+        "seq": "3"
+      },
+      "first_fill_difference": null,
+      "reduction_allowed": true,
+      "regression_analysis_allowed": true,
+      "status": "divergence",
+      "unknown": [
+        "source_location",
+        "maker_from_depth"
+      ]
+    }
+  },
+  "prediction": {
+    "basis": "observed_queue_heads",
+    "candidate_maker": "30",
+    "reference_maker": "40",
+    "seq": "3"
+  },
+  "reason": "Only the synthetic continuation shows a fill difference.",
+  "schema": "one-lot-1",
+  "source": "synthetic",
+  "status": "distinguished"
+}

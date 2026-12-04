@@ -1,0 +1,74 @@
+{
+  "schema": "verification-draft-1",
+  "kind": "expectation",
+  "summary": {
+    "status": "divergence",
+    "first_difference": {"mode": "full", "seq": "3"},
+    "first_fill_difference": {"mode": "trades", "seq": "4"},
+    "unknown": ["maker_from_depth", "source_location", "repeatability"]
+  },
+  "modes": {
+    "full": {
+      "required": true,
+      "status": "divergence",
+      "through_seq": "3",
+      "difference": {"field": "asks[0].order_id", "expected": "40", "actual": "30"},
+      "reference_asks": [
+        {"order_id": "40", "price": "100", "quantity": "6"},
+        {"order_id": "30", "price": "100", "quantity": "8"}
+      ],
+      "candidate_asks": [
+        {"order_id": "30", "price": "100", "quantity": "8"},
+        {"order_id": "40", "price": "100", "quantity": "6"}
+      ]
+    },
+    "trades": {
+      "required": true,
+      "status": "divergence",
+      "through_seq": "4",
+      "difference": {"field": "trades[0].maker", "expected": "40", "actual": "30"},
+      "reference_trade": {"maker": "40", "taker": "10", "price": "100", "quantity": "6"},
+      "candidate_trade": {"maker": "30", "taker": "10", "price": "100", "quantity": "6"}
+    },
+    "aggregate": {
+      "required": false,
+      "status": "match",
+      "through_seq": "4"
+    }
+  },
+  "input": {
+    "path": "examples/fifo.jsonl",
+    "sha256": "548a44c1d93bfa6d24b1cf4050537991e63d33721f90750e94a4f10b5360442f",
+    "commands": "4",
+    "format": "1",
+    "rules": "0.2.0",
+    "session": "fifo",
+    "instrument": "TEST",
+    "price_unit": "tick",
+    "quantity_unit": "lot"
+  },
+  "setup": {
+    "source_revision": "a91497ef61951422afc4ee598a61ae7353bdf802",
+    "binary_sha256": null,
+    "platform": "linux",
+    "reference": "reference",
+    "candidate": "examples/acceptance/fifo_bug.py",
+    "candidate_dependency": "examples/acceptance/python_engine.py",
+    "protocol": "1",
+    "capabilities": ["full", "trades", "aggregate"],
+    "batch_size": "1",
+    "reset": true,
+    "durable": false
+  },
+  "repetitions": {
+    "initial_per_mode": "3",
+    "additional_on_difference": "10",
+    "completed": {"full": "0", "trades": "0", "aggregate": "0"}
+  },
+  "evidence": {
+    "hand_calculations": "tests/matching/expected.json",
+    "peer_expectations": "examples/acceptance/expected.json",
+    "historical_builtin": "tests/history/fifo.diff.json",
+    "runs": []
+  }
+}

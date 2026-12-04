@@ -1,0 +1,458 @@
+{
+  "case_id": "original-d9626189ad055e6b",
+  "evidence": {
+    "runs": [
+      {
+        "attempt": "1",
+        "exit_code": 0,
+        "mode": "trades",
+        "report": {
+          "candidate": "faulty-fifo",
+          "commands": "3",
+          "header": {
+            "format": "1",
+            "instrument": "TEST",
+            "price_unit": "tick",
+            "quantity_unit": "lot",
+            "rules": "0.2.0",
+            "session": "fifo",
+            "type": "header"
+          },
+          "mode": "trades",
+          "reference": "reference",
+          "scope": "new trades only",
+          "status": "match"
+        },
+        "through_seq": "3",
+        "views_sha256": "ff26e644c8ad0196dfdc793a0dda8bd10b7fc67eb18fc0c38f85037ae10b4f94"
+      },
+      {
+        "attempt": "2",
+        "exit_code": 0,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "ff26e644c8ad0196dfdc793a0dda8bd10b7fc67eb18fc0c38f85037ae10b4f94"
+      },
+      {
+        "attempt": "3",
+        "exit_code": 0,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "ff26e644c8ad0196dfdc793a0dda8bd10b7fc67eb18fc0c38f85037ae10b4f94"
+      },
+      {
+        "attempt": "1",
+        "exit_code": 1,
+        "mode": "full",
+        "report": {
+          "candidate": "faulty-fifo",
+          "candidate_view": {
+            "active_ids": [
+              "30",
+              "40"
+            ],
+            "asks": [
+              {
+                "order_id": "30",
+                "price": "100",
+                "quantity": "8"
+              },
+              {
+                "order_id": "40",
+                "price": "100",
+                "quantity": "6"
+              }
+            ],
+            "bids": [],
+            "receipt": {
+              "cancelled": "0",
+              "command_id": "103",
+              "new_trade_count": "1",
+              "newly_cancelled": "0",
+              "order_id": "20",
+              "original_seq": "3",
+              "outcome": "accepted",
+              "remaining": "0",
+              "replayed": false,
+              "seq": "3",
+              "time_us": "1000",
+              "trades": [
+                {
+                  "maker": "40",
+                  "price": "100",
+                  "quantity": "4",
+                  "taker": "20"
+                }
+              ],
+              "type": "receipt"
+            }
+          },
+          "context": [
+            {
+              "command_id": "101",
+              "order_id": "40",
+              "price": "100",
+              "quantity": "10",
+              "seq": "1",
+              "side": "sell",
+              "time_us": "0",
+              "type": "new"
+            },
+            {
+              "command_id": "102",
+              "order_id": "30",
+              "price": "100",
+              "quantity": "8",
+              "seq": "2",
+              "side": "sell",
+              "time_us": "0",
+              "type": "new"
+            },
+            {
+              "command_id": "103",
+              "order_id": "20",
+              "price": "100",
+              "quantity": "4",
+              "seq": "3",
+              "side": "buy",
+              "time_us": "1000",
+              "type": "new"
+            }
+          ],
+          "difference": {
+            "actual": "30",
+            "expected": "40",
+            "field": "asks[0].order_id"
+          },
+          "header": {
+            "format": "1",
+            "instrument": "TEST",
+            "price_unit": "tick",
+            "quantity_unit": "lot",
+            "rules": "0.2.0",
+            "session": "fifo",
+            "type": "header"
+          },
+          "line": "4",
+          "mode": "full",
+          "reference": "reference",
+          "reference_view": {
+            "active_ids": [
+              "30",
+              "40"
+            ],
+            "asks": [
+              {
+                "order_id": "40",
+                "price": "100",
+                "quantity": "6"
+              },
+              {
+                "order_id": "30",
+                "price": "100",
+                "quantity": "8"
+              }
+            ],
+            "bids": [],
+            "receipt": {
+              "cancelled": "0",
+              "command_id": "103",
+              "new_trade_count": "1",
+              "newly_cancelled": "0",
+              "order_id": "20",
+              "original_seq": "3",
+              "outcome": "accepted",
+              "remaining": "0",
+              "replayed": false,
+              "seq": "3",
+              "time_us": "1000",
+              "trades": [
+                {
+                  "maker": "40",
+                  "price": "100",
+                  "quantity": "4",
+                  "taker": "20"
+                }
+              ],
+              "type": "receipt"
+            }
+          },
+          "scope": "receipts, ordered queues and active order IDs",
+          "seq": "3",
+          "status": "divergence"
+        },
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "2",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "3",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "4",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "5",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "6",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "7",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "8",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "9",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "10",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "11",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "12",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "13",
+        "exit_code": 1,
+        "mode": "full",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305"
+      },
+      {
+        "attempt": "1",
+        "exit_code": 0,
+        "mode": "aggregate",
+        "report": {
+          "candidate": "faulty-fifo",
+          "commands": "3",
+          "header": {
+            "format": "1",
+            "instrument": "TEST",
+            "price_unit": "tick",
+            "quantity_unit": "lot",
+            "rules": "0.2.0",
+            "session": "fifo",
+            "type": "header"
+          },
+          "mode": "aggregate",
+          "reference": "reference",
+          "scope": "price and total lots only",
+          "status": "match"
+        },
+        "through_seq": "3",
+        "views_sha256": "69f305e364b4265413111e1a7c037ffc4c02561aa22b62ecc01a51099a12da35"
+      },
+      {
+        "attempt": "2",
+        "exit_code": 0,
+        "mode": "aggregate",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "69f305e364b4265413111e1a7c037ffc4c02561aa22b62ecc01a51099a12da35"
+      },
+      {
+        "attempt": "3",
+        "exit_code": 0,
+        "mode": "aggregate",
+        "report_attempt": "1",
+        "through_seq": "3",
+        "views_sha256": "69f305e364b4265413111e1a7c037ffc4c02561aa22b62ecc01a51099a12da35"
+      }
+    ]
+  },
+  "input": {
+    "commands": "3",
+    "format": "1",
+    "instrument": "TEST",
+    "path": "original/input.jsonl",
+    "price_unit": "tick",
+    "quantity_unit": "lot",
+    "rules": "0.2.0",
+    "session": "fifo",
+    "sha256": "d9626189ad055e6bcd0929e959b1e8677a86a1ee38deb8e8b8cc401bcf5bf22f",
+    "type": "header"
+  },
+  "kind": "observation",
+  "modes": {
+    "aggregate": {
+      "frequencies": {
+        "69f305e364b4265413111e1a7c037ffc4c02561aa22b62ecc01a51099a12da35": "3"
+      },
+      "required": false,
+      "status": "match",
+      "through_seq": "3"
+    },
+    "full": {
+      "candidate_asks": [
+        {
+          "order_id": "30",
+          "price": "100",
+          "quantity": "8"
+        },
+        {
+          "order_id": "40",
+          "price": "100",
+          "quantity": "6"
+        }
+      ],
+      "candidate_bids": [],
+      "difference": {
+        "actual": "30",
+        "expected": "40",
+        "field": "asks[0].order_id"
+      },
+      "frequencies": {
+        "9d28731d9ede11b9f06a8157a3216e81fd332391ee584d69c9ea733d1b9ec305": "13"
+      },
+      "reference_asks": [
+        {
+          "order_id": "40",
+          "price": "100",
+          "quantity": "6"
+        },
+        {
+          "order_id": "30",
+          "price": "100",
+          "quantity": "8"
+        }
+      ],
+      "reference_bids": [],
+      "required": false,
+      "status": "divergence",
+      "through_seq": "3"
+    },
+    "trades": {
+      "frequencies": {
+        "ff26e644c8ad0196dfdc793a0dda8bd10b7fc67eb18fc0c38f85037ae10b4f94": "3"
+      },
+      "observed": {
+        "candidate": [
+          {
+            "maker": "40",
+            "price": "100",
+            "quantity": "4",
+            "taker": "20"
+          }
+        ],
+        "reference": [
+          {
+            "maker": "40",
+            "price": "100",
+            "quantity": "4",
+            "taker": "20"
+          }
+        ],
+        "seq": "3"
+      },
+      "required": true,
+      "status": "match",
+      "through_seq": "3"
+    }
+  },
+  "origin": "original",
+  "repetitions": {
+    "additional_on_difference": "10",
+    "completed": {
+      "aggregate": "3",
+      "full": "13",
+      "trades": "3"
+    },
+    "initial_per_mode": "3"
+  },
+  "schema": "verification-draft-1",
+  "setup": {
+    "batch_size": "1",
+    "binary_sha256": "4ef7aad4c303d1edf19f69f5a428a20c64b461166f26080530f814e34561b53b",
+    "candidate": "faulty-fifo",
+    "capabilities": [
+      "full",
+      "trades",
+      "aggregate"
+    ],
+    "compiler": "GNU 13.3.0",
+    "durable": false,
+    "level_cache": false,
+    "platform": "linux",
+    "reference": "reference",
+    "reset": true,
+    "version": "1.0.0"
+  },
+  "summary": {
+    "first_difference": {
+      "mode": "full",
+      "seq": "3"
+    },
+    "first_fill_difference": null,
+    "reduction_allowed": true,
+    "regression_analysis_allowed": true,
+    "status": "divergence",
+    "unknown": [
+      "source_location",
+      "maker_from_depth"
+    ]
+  }
+}

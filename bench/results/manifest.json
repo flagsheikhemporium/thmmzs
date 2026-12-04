@@ -1,0 +1,30 @@
+{
+  "cancel": {
+    "depth": 256,
+    "commands": 8192,
+    "cancels": 4096,
+    "orders": 4096,
+    "sha256": "0808bef572a317eae061b3bb687ef5497c569f8bc3d978157d8e7936cdd2dbdc"
+  },
+  "dense": {
+    "depth": 64,
+    "commands": 8192,
+    "cancels": 4096,
+    "orders": 4096,
+    "sha256": "fd0c8e0ac3ef06ff2909863b98ccec16ac75348a0db0e66905c026b7dc69bb16"
+  },
+  "sparse": {
+    "depth": 64,
+    "commands": 8192,
+    "cancels": 4096,
+    "orders": 4096,
+    "sha256": "746ccd42432cda3cbafbd2a3613ddad69fb7f60811e892278f32c9a6573dcc18"
+  },
+  "sweep": {
+    "depth": 32,
+    "commands": 8448,
+    "cancels": 0,
+    "orders": 8448,
+    "sha256": "9e3cbdb118be9b800388d0646696250ae2c431ccedce7521a9f91c36d065ee91"
+  }
+}

@@ -1,0 +1,11 @@
+{"format":"1","generator":"1","instrument":"TEST","price_unit":"tick","quantity_unit":"lot","rounds":"2","rules":"0.2.0","scenario":"retry","seed":"42","session":"synthetic","type":"header"}
+{"command_id":"1","order_id":"1","price":"106","quantity":"6","seq":"1","side":"sell","time_us":"0","type":"new"}
+{"command_id":"2","order_id":"2","price":"106","quantity":"1","seq":"2","side":"buy","time_us":"0","type":"new"}
+{"command_id":"2","order_id":"2","price":"106","quantity":"1","seq":"3","side":"buy","time_us":"0","type":"new"}
+{"command_id":"4","order_id":"1","seq":"4","time_us":"0","type":"cancel"}
+{"command_id":"4","order_id":"1","seq":"5","time_us":"0","type":"cancel"}
+{"command_id":"6","order_id":"6","price":"100","quantity":"4","seq":"6","side":"sell","time_us":"1000","type":"new"}
+{"command_id":"7","order_id":"7","price":"100","quantity":"1","seq":"7","side":"buy","time_us":"1000","type":"new"}
+{"command_id":"7","order_id":"7","price":"100","quantity":"1","seq":"8","side":"buy","time_us":"1000","type":"new"}
+{"command_id":"9","order_id":"6","seq":"9","time_us":"1000","type":"cancel"}
+{"command_id":"9","order_id":"6","seq":"10","time_us":"1000","type":"cancel"}

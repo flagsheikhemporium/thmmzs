@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 424" width="1120" height="424" role="img" aria-labelledby="title desc">
+<title id="title">MarketReplay 验证流程</title><desc id="desc">同一日志送入两套引擎，逐条检查分歧。内置和外部引擎都支持失败用例缩减。恢复验证和压测独立执行。</desc>
+<style>
+text{font-family:Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}
+.label{font-size:23px;font-weight:700}.sub{font-size:18px}
+.bg{fill:#f6f8fb}.box{fill:#ffffff;stroke:#d4dde7}.label{fill:#142b43}.sub{fill:#45617a}.edge{stroke:#668198}.tip{fill:#668198}.mint{color:#007b6a;fill:#dcf6f0}.blue{color:#305ebb;fill:#e5efff}.amber{color:#a64717;fill:#ffeddb}
+@media (prefers-color-scheme:dark){.bg{fill:#0b1726}.box{fill:#112438;stroke:#345069}.label{fill:#ebf4ff}.sub{fill:#b0c5da}.edge{stroke:#7696b4}.tip{fill:#7696b4}.mint{color:#62ead1;fill:#103f43}.blue{color:#94b6ff;fill:#1e3756}.amber{color:#ffb573;fill:#493128}}
+</style>
+<rect class="bg" width="1120" height="424" rx="16"/>
+<path class="edge" d="M218 147H243V82H266" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(266 82) rotate(0)" d="M0 0l-11 -6v12Z"/>
+<path class="edge" d="M243 147V212H266" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(266 212) rotate(0)" d="M0 0l-11 -6v12Z"/>
+<path class="edge" d="M500 82H524V147H548 M500 212H524V147" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(548 147) rotate(0)" d="M0 0l-11 -6v12Z"/>
+<path class="edge" d="M782 147H831" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(831 147) rotate(0)" d="M0 0l-11 -6v12Z"/>
+<path class="edge" d="M120 203V287H385V308" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(385 308) rotate(90)" d="M0 0l-11 -6v12Z"/>
+<path class="edge" d="M385 287H668V308" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(668 308) rotate(90)" d="M0 0l-11 -6v12Z"/>
+<path class="edge" d="M963 203V308" fill="none" stroke-width="2.5"/><path class="tip" transform="translate(963 308) rotate(90)" d="M0 0l-11 -6v12Z"/>
+<circle class="tip" cx="243" cy="147" r="4"/>
+<circle class="tip" cx="524" cy="147" r="4"/>
+<circle class="tip" cx="385" cy="287" r="4"/>
+<g transform="translate(22 92)">
+<rect class="box" width="196" height="110" stroke-width="1.6" rx="13"/>
+<g class="mint" transform="translate(17 23)"><rect width="34" height="34" rx="8"/>
+<path d="M3 3h14l4 4v14H3ZM7 8h4M7 12h10M7 16h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="48">命令日志</text><text class="sub" x="19" y="82">JSONL · 格式 1</text>
+</g>
+<g transform="translate(270 27)">
+<rect class="box" width="230" height="110" stroke-width="1.6" rx="13"/>
+<g class="blue" transform="translate(17 23)"><rect width="34" height="34" rx="8"/>
+<path d="M3 6h18M3 12h18M3 18h18M6 3v18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="48">参考引擎</text><text class="sub" x="19" y="82">线性扫描</text>
+</g>
+<g transform="translate(270 157)">
+<rect class="box" width="230" height="110" stroke-width="1.6" rx="13"/>
+<g class="blue" transform="translate(17 23)"><rect width="34" height="34" rx="8"/>
+<path d="M4 3v18M9 5h10v4H9ZM9 14h7v4H9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="48">候选引擎</text><text class="sub" x="19" y="82">内置索引或外部进程</text>
+</g>
+<g transform="translate(552 92)">
+<rect class="box" width="230" height="110" stroke-width="1.6" rx="13"/>
+<g class="mint" transform="translate(17 23)"><rect width="34" height="34" rx="8"/>
+<path d="M3 7h17l-4-4M21 17H4l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="48">逐条比对</text><text class="sub" x="19" y="82">每条命令执行后</text>
+</g>
+<g transform="translate(835 92)">
+<rect class="box" width="256" height="110" stroke-width="1.6" rx="13"/>
+<g class="amber" transform="translate(17 23)"><rect width="34" height="34" rx="8"/>
+<path d="M4 5h5l7 7h5M4 19h5l7-7M4 5v0M18 9l3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="48">首次分歧</text><text class="sub" x="19" y="82">第 603 条 · #40 → #30</text>
+</g>
+<g transform="translate(270 312)">
+<rect class="box" width="230" height="92" stroke-width="1.6" rx="13"/>
+<g class="blue" transform="translate(17 14)"><rect width="34" height="34" rx="8"/>
+<path d="M5 7a9 9 0 1 1-1 9M5 2v6h6M12 8v5l4 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="39">崩溃恢复</text><text class="sub" x="19" y="73">快照与预写日志</text>
+</g>
+<g transform="translate(552 312)">
+<rect class="box" width="230" height="92" stroke-width="1.6" rx="13"/>
+<g class="blue" transform="translate(17 14)"><rect width="34" height="34" rx="8"/>
+<path d="M2 13h5l3-9 4 16 3-9 2 2h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="39">负载测试</text><text class="sub" x="19" y="73">排队、服务时间与 P99</text>
+</g>
+<g transform="translate(835 312)">
+<rect class="box" width="256" height="92" stroke-width="1.6" rx="13"/>
+<g class="amber" transform="translate(17 14)"><rect width="34" height="34" rx="8"/>
+<path d="M3 9h6V3M9 9 2 2M21 15h-6v6M15 15l7 7M3 15h6v6M9 15l-7 7M21 9h-6V3M15 9l7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 5)"/></g>
+<text class="label" x="62" y="39">缩减复现用例</text><text class="sub" x="19" y="73">内置引擎或外部进程</text>
+</g>
+</svg>

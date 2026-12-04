@@ -1,0 +1,7 @@
+{"format":"1","instrument":"TEST","price_unit":"tick","quantity_unit":"lot","rules":"0.2.0","session":"session","type":"results"}
+{"cancelled":"0","command_id":"101","new_trade_count":"0","newly_cancelled":"0","order_id":"1","original_seq":"1","outcome":"accepted","remaining":"10","replayed":false,"seq":"1","time_us":"0","trades":[],"type":"receipt"}
+{"cancelled":"0","command_id":"102","new_trade_count":"1","newly_cancelled":"0","order_id":"2","original_seq":"2","outcome":"accepted","remaining":"0","replayed":false,"seq":"2","time_us":"0","trades":[{"maker":"1","price":"100","quantity":"4","taker":"2"}],"type":"receipt"}
+{"cancelled":"6","command_id":"103","new_trade_count":"0","newly_cancelled":"6","order_id":"1","original_seq":"3","outcome":"accepted","remaining":"0","replayed":false,"seq":"3","time_us":"1000","trades":[],"type":"receipt"}
+{"cancelled":"6","command_id":"103","new_trade_count":"0","newly_cancelled":"0","order_id":"1","original_seq":"3","outcome":"accepted","remaining":"0","replayed":true,"seq":"4","time_us":"1000","trades":[],"type":"receipt"}
+{"cancelled":"0","command_id":"104","new_trade_count":"0","newly_cancelled":"0","order_id":"1","original_seq":"5","outcome":"already_cancelled","remaining":"0","replayed":false,"seq":"5","time_us":"2000","trades":[],"type":"receipt"}
+{"asks":[],"bids":[],"type":"book","watermark":"5"}

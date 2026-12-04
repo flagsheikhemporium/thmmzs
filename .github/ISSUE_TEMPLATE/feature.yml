@@ -1,0 +1,16 @@
+name: Feature proposal
+description: Suggest a matching rule, verification scenario or usability improvement.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal synthetic example and expected result
+      description: Describe the behavior and how to verify it without private data.
+    validations:
+      required: true

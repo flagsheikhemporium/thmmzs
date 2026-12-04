@@ -1,0 +1,137 @@
+{
+  "candidate": "faulty-fifo",
+  "candidate_view": {
+    "active_ids": [
+      "30",
+      "40"
+    ],
+    "asks": [
+      {
+        "order_id": "30",
+        "price": "100",
+        "quantity": "8"
+      },
+      {
+        "order_id": "40",
+        "price": "100",
+        "quantity": "6"
+      }
+    ],
+    "bids": [],
+    "receipt": {
+      "cancelled": "0",
+      "command_id": "103",
+      "new_trade_count": "1",
+      "newly_cancelled": "0",
+      "order_id": "20",
+      "original_seq": "3",
+      "outcome": "accepted",
+      "remaining": "0",
+      "replayed": false,
+      "seq": "3",
+      "time_us": "1000",
+      "trades": [
+        {
+          "maker": "40",
+          "price": "100",
+          "quantity": "4",
+          "taker": "20"
+        }
+      ],
+      "type": "receipt"
+    }
+  },
+  "context": [
+    {
+      "command_id": "101",
+      "order_id": "40",
+      "price": "100",
+      "quantity": "10",
+      "seq": "1",
+      "side": "sell",
+      "time_us": "0",
+      "type": "new"
+    },
+    {
+      "command_id": "102",
+      "order_id": "30",
+      "price": "100",
+      "quantity": "8",
+      "seq": "2",
+      "side": "sell",
+      "time_us": "0",
+      "type": "new"
+    },
+    {
+      "command_id": "103",
+      "order_id": "20",
+      "price": "100",
+      "quantity": "4",
+      "seq": "3",
+      "side": "buy",
+      "time_us": "1000",
+      "type": "new"
+    }
+  ],
+  "difference": {
+    "actual": "30",
+    "expected": "40",
+    "field": "asks[0].order_id"
+  },
+  "header": {
+    "format": "1",
+    "instrument": "TEST",
+    "price_unit": "tick",
+    "quantity_unit": "lot",
+    "rules": "0.2.0",
+    "session": "fifo",
+    "type": "header"
+  },
+  "line": "4",
+  "mode": "full",
+  "reference": "reference",
+  "reference_view": {
+    "active_ids": [
+      "30",
+      "40"
+    ],
+    "asks": [
+      {
+        "order_id": "40",
+        "price": "100",
+        "quantity": "6"
+      },
+      {
+        "order_id": "30",
+        "price": "100",
+        "quantity": "8"
+      }
+    ],
+    "bids": [],
+    "receipt": {
+      "cancelled": "0",
+      "command_id": "103",
+      "new_trade_count": "1",
+      "newly_cancelled": "0",
+      "order_id": "20",
+      "original_seq": "3",
+      "outcome": "accepted",
+      "remaining": "0",
+      "replayed": false,
+      "seq": "3",
+      "time_us": "1000",
+      "trades": [
+        {
+          "maker": "40",
+          "price": "100",
+          "quantity": "4",
+          "taker": "20"
+        }
+      ],
+      "type": "receipt"
+    }
+  },
+  "scope": "receipts, ordered queues and active order IDs",
+  "seq": "3",
+  "status": "divergence"
+}

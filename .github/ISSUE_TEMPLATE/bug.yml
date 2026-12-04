@@ -1,0 +1,23 @@
+name: Reproducible bug
+description: Report a build issue, unexpected receipt or comparison result.
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version, OS, compiler and build profile
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction
+      description: Include commands and a small synthetic log or generator seed. Omit production data and credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      description: Include mode, exit code and first differing field or compiler error where available.
+    validations:
+      required: true

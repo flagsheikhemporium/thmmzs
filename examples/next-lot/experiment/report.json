@@ -1,0 +1,298 @@
+{
+  "case_id": "experiment-508487dbc89fc8b5",
+  "evidence": {
+    "runs": [
+      {
+        "attempt": "1",
+        "exit_code": 1,
+        "mode": "trades",
+        "report": {
+          "candidate": "faulty-fifo",
+          "candidate_view": {
+            "trades": [
+              {
+                "maker": "30",
+                "price": "100",
+                "quantity": "1",
+                "taker": "50"
+              }
+            ]
+          },
+          "context": [
+            {
+              "command_id": "101",
+              "order_id": "40",
+              "price": "100",
+              "quantity": "10",
+              "seq": "1",
+              "side": "sell",
+              "time_us": "0",
+              "type": "new"
+            },
+            {
+              "command_id": "102",
+              "order_id": "30",
+              "price": "100",
+              "quantity": "8",
+              "seq": "2",
+              "side": "sell",
+              "time_us": "0",
+              "type": "new"
+            },
+            {
+              "command_id": "103",
+              "order_id": "20",
+              "price": "100",
+              "quantity": "4",
+              "seq": "3",
+              "side": "buy",
+              "time_us": "1000",
+              "type": "new"
+            },
+            {
+              "command_id": "105",
+              "order_id": "50",
+              "price": "100",
+              "quantity": "1",
+              "seq": "4",
+              "side": "buy",
+              "time_us": "1000",
+              "type": "new"
+            }
+          ],
+          "difference": {
+            "actual": "30",
+            "expected": "40",
+            "field": "trades[0].maker"
+          },
+          "header": {
+            "format": "1",
+            "instrument": "TEST",
+            "price_unit": "tick",
+            "quantity_unit": "lot",
+            "rules": "0.2.0",
+            "session": "fifo",
+            "type": "header"
+          },
+          "line": "5",
+          "mode": "trades",
+          "reference": "reference",
+          "reference_view": {
+            "trades": [
+              {
+                "maker": "40",
+                "price": "100",
+                "quantity": "1",
+                "taker": "50"
+              }
+            ]
+          },
+          "scope": "new trades only",
+          "seq": "4",
+          "status": "divergence"
+        },
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "2",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "3",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "4",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "5",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "6",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "7",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "8",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "9",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "10",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "11",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "12",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      },
+      {
+        "attempt": "13",
+        "exit_code": 1,
+        "mode": "trades",
+        "report_attempt": "1",
+        "through_seq": "4",
+        "views_sha256": "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25"
+      }
+    ]
+  },
+  "input": {
+    "commands": "4",
+    "format": "1",
+    "instrument": "TEST",
+    "path": "experiment/input.jsonl",
+    "price_unit": "tick",
+    "quantity_unit": "lot",
+    "rules": "0.2.0",
+    "session": "fifo",
+    "sha256": "508487dbc89fc8b5d3af5302322eedda24f112a31c75787bd0d2a05a4983f364",
+    "type": "header"
+  },
+  "kind": "observation",
+  "modes": {
+    "trades": {
+      "candidate_trade": {
+        "maker": "30",
+        "price": "100",
+        "quantity": "1",
+        "taker": "50"
+      },
+      "difference": {
+        "actual": "30",
+        "expected": "40",
+        "field": "trades[0].maker"
+      },
+      "frequencies": {
+        "addc989009dc395653cb840fbea0edc716c8de408d3b4c9aed26cb0ed6bb9f25": "13"
+      },
+      "observed": {
+        "candidate": [
+          {
+            "maker": "30",
+            "price": "100",
+            "quantity": "1",
+            "taker": "50"
+          }
+        ],
+        "reference": [
+          {
+            "maker": "40",
+            "price": "100",
+            "quantity": "1",
+            "taker": "50"
+          }
+        ],
+        "seq": "4"
+      },
+      "reference_trade": {
+        "maker": "40",
+        "price": "100",
+        "quantity": "1",
+        "taker": "50"
+      },
+      "required": true,
+      "status": "divergence",
+      "through_seq": "4"
+    }
+  },
+  "origin": "experiment",
+  "repetitions": {
+    "additional_on_difference": "10",
+    "completed": {
+      "trades": "13"
+    },
+    "initial_per_mode": "3"
+  },
+  "schema": "verification-draft-1",
+  "setup": {
+    "batch_size": "1",
+    "binary_sha256": "4ef7aad4c303d1edf19f69f5a428a20c64b461166f26080530f814e34561b53b",
+    "candidate": "faulty-fifo",
+    "capabilities": [
+      "full",
+      "trades",
+      "aggregate"
+    ],
+    "compiler": "GNU 13.3.0",
+    "durable": false,
+    "level_cache": false,
+    "platform": "linux",
+    "reference": "reference",
+    "reset": true,
+    "version": "1.0.0"
+  },
+  "summary": {
+    "first_difference": {
+      "mode": "trades",
+      "seq": "4"
+    },
+    "first_fill_difference": {
+      "mode": "trades",
+      "seq": "4"
+    },
+    "reduction_allowed": true,
+    "regression_analysis_allowed": true,
+    "status": "divergence",
+    "unknown": [
+      "full_not_requested",
+      "aggregate_not_requested",
+      "source_location"
+    ]
+  }
+}
